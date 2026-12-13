@@ -8,4 +8,4 @@ We study uniformly driven activated random walk on a cube of side L with N = L^d
 
 Paper: [mixing-of-activated-random-walk-on-wired-cubes.pdf](mixing-of-activated-random-walk-on-wired-cubes.pdf)
 
-DOI: [10.5281/zenodo.25157904](https://doi.org/10.5281/zenodo.25157904)
+DOI: [10.5281/zenodo.25157903](https://doi.org/10.5281/zenodo.25157903)
